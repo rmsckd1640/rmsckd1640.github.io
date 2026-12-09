@@ -1,0 +1,16 @@
+@import url('https://giscus.app/themes/light.css');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap');
+main{
+  --color-canvas-default:#FFFFFF;--color-canvas-subtle:#F8FAFC;--color-canvas-inset:#F6F8FA;--color-canvas-overlay:#F8FAFC;
+  --color-border-default:#CBD5E1;--color-border-muted:#E2E8F0;
+  --color-fg-default:#0F172A;--color-fg-muted:#475569;--color-fg-subtle:#64748B;
+  --color-accent-fg:#E8471B;--color-accent-emphasis:#E8471B;--color-accent-muted:rgba(232,71,27,.4);--color-accent-subtle:rgba(255,107,74,.12);
+  --color-btn-bg:#F8FAFC;--color-btn-border:#CBD5E1;--color-btn-hover-bg:rgba(255,107,74,.12);--color-btn-hover-border:#E8471B;--color-btn-active-border:#E8471B;
+  --color-btn-primary-text:#FFFFFF;--color-btn-primary-bg:#E8471B;--color-btn-primary-border:#E8471B;--color-btn-primary-hover-bg:#E8471B;--color-btn-primary-hover-border:#E8471B;
+  --color-btn-primary-disabled-text:#FFFFFF;--color-btn-primary-disabled-bg:rgba(232,71,27,.4);--color-btn-primary-disabled-border:transparent;
+  --color-social-reaction-bg-hover:rgba(255,107,74,.12);--color-social-reaction-bg-reacted-hover:rgba(255,107,74,.12);
+  --color-segmented-control-bg:#F8FAFC;--color-segmented-control-button-bg:#FFFFFF;--color-segmented-control-button-selected-border:#CBD5E1;
+  font-family:'Noto Sans KR',system-ui,sans-serif;
+}
+main .gsc-comment-box,main .gsc-comment>div{border-radius:12px}
+main .btn,main .gsc-social-reaction-summary-item{border-radius:8px}
