@@ -2,6 +2,7 @@
 title: "[Roccia Cup] EC2 메모리 부족 장애 대응과 모니터링 기반 운영 안정성 검증"
 date: 2025-11-12 17:08:32 +0900
 tags: ["트러블슈팅"]
+thumbnail: /assets/img/thumbs/roccia-cup.png
 summary: "클라이밍 동아리 Roccia901에서 진행하는 대회 운영을 위해 점수 제출과 랭킹 조회가 가능한 PWA(Progressive Web App)를 개발했다. 서비스 규모가 크지 않고 운영 기간도 하루였기 때문에 배포 환경은 AWS 프리티어인 EC2 t2.micro 인스턴스로 구성했다. 배포는 로컬에서"
 ---
 

@@ -16,3 +16,4 @@ exclude: [vendor, Gemfile, Gemfile.lock, README.md, .bundle]
 series_list:
   - { name: "알고리즘", slug: algorithm }
   - { name: "스프링 핵심 원리 - 기본편", slug: spring-core }
+  - { name: "Cking(크킹) 개발 로그", slug: cking }
